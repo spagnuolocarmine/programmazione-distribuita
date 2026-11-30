@@ -42,6 +42,9 @@ Data di consegna della prova TODO entro le ore 9:00 tramite la piattaforma e-lea
 
 ![quiz-a-2026](https://github.com/spagnuolocarmine/programmazione-distribuita/raw/main/data/scores/quiz_a_2627.png)
 
+**Quiz B**
+
+![quiz-b-2026](https://github.com/spagnuolocarmine/programmazione-distribuita/raw/main/data/scores/quiz_b_2627.png)
 
 
 # A.A. 2025/2026
