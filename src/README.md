@@ -61,9 +61,9 @@ Ven | 09:00-11:00 | F8
 |04/12/2026 |30. Laboratorio J2EE Simulazione |  |  |
 |07/12/2026 |31. Laboratorio J2EE Simulazione |  |  |
 |10/12/2026 |32. Introduzione al Cloud Computing| [Materiale didattico Cloud Computing](https://docs.google.com/document/d/1qztqnePWxVVycWgcF0aw1BgbHyVKI3r6CUQ5Vrva1Y8/edit?usp=sharing) |  |
-|11/12/2026 |33.  Cloud Computing Pratica  |  |  | 
+|11/12/2026 |33.  Laboratorio J2EE Simulazione [Prova di esempio](https://github.com/spagnuolocarmine/programmazione-distribuita/raw/main/data/PD_Exam___30_10_2026.pdf)  |  |  | 
 |14/12/2026 |34. Laboratorio J2EE Simulazione |  |  |
-|18/12/2026 |35 e 36 (4 ore). 📝 Prova Parte C - Sessione 1 (9-11 Cognome A – H) Sessione 2 (11-13 Cognome I – Z)|  |  |
+|18/12/2026 |35 e 36 (4 ore). 📝 Prova Parte C - Sessione 1 (9-11 Cognome A – H) Sessione 2 (11-13 Cognome )|  |  |
 <!--[🏆](https://docs.google.com/spreadsheets/d/1lC3Gts3sGeDMQfIWpP_WDHZkkPGubPOS5cgMpXGguk4/edit?usp=sharing)-->
 ---
 
